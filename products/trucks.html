@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apexco Global Energy Products</title>
+    <link rel="icon" type="image/x-icon" href="/assets/Logo.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Poppins Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/Style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+
+    <!-- PAGE LOADER -->
+    <div id="loader" class="fixed inset-0 bg-white flex items-center justify-center z-[9999]">
+
+        <div class="flex flex-col items-center gap-6">
+
+            <!-- LOGO -->
+            <img src="/Assets/Logo.png" class="h-16 animate-pulse">
+
+            <!-- LOADING SPINNER -->
+            <div class="w-10 h-10 border-4 border-gray-200 border-t-[#BE0B31] rounded-full animate-spin"></div>
+
+        </div>
+
+    </div>
+
+
+    <script>
+        window.addEventListener("load", function () {
+            const loader = document.getElementById("loader");
+            loader.style.opacity = "0";
+            loader.style.transition = "opacity 0.5s ease";
+
+            setTimeout(() => {
+                loader.style.display = "none";
+            }, 500);
+        });
+    </script>
+
+    <!-- NAVBAR -->
+    <header class="fixed top-0 left-0 w-full bg-white z-50 shadow nav-font">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="flex items-center justify-between h-20">
+
+                <!-- LOGO -->
+                <div>
+                    <a href="/index.html">
+                        <img src="/Assets/Logo.png" class="h-10" alt="Logo">
+                    </a>
+                </div>
+
+                <!-- DESKTOP MENU -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm">
+
+                    <a href="/index.html" class="text-gray-700 hover:text-red-600">
+                        Home
+                    </a>
+
+                    <a href="/pages/about.html" class=" text-gray-700 hover:text-red-600 ">
+                        About Us
+                    </a>
+
+                    <a href="/pages/service.html" class=" text-gray-700 hover:text-red-600 ">
+                        Services
+                    </a>
+
+                    <a href="/pages/products.html" class="  bg-red-600 text-white px-5 py-2">
+                        Products
+                    </a>
+
+                    <a href="/pages/contact.html" class="text-gray-700 hover:text-red-600">
+                        Contact Us
+                    </a>
+
+                </nav>
+
+                <!-- MOBILE MENU BUTTON -->
+                <button id="menuBtn" class="md:hidden">
+                    <i data-lucide="grip" class="w-7 h-7"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MOBILE MENU -->
+        <div id="mobileMenu" class="hidden md:hidden fixed top-20 left-0 w-full h-screen bg-white nav-font">
+
+            <a href="/index.html" class="block px-6 py-4 border-b">Home</a>
+            <a href="/pages/about.html" class="block px-6 py-4 border-b">About Us</a>
+            <a href="/pages/service.html" class=" block px-6 py-4 border-b">Services</a>
+            <a href="/pages/products.html" class="  block px-6 py-4 bg-red-600 text-white">Products</a>
+            <a href="/pages/contact.html" class="block px-6 py-4">Contact Us</a>
+
+        </div>
+
+    </header>
+
+
+
+
+
+
+
+
+    <!-- BANNER -->
+    <section class="relative h-[350px] pt-20">
+
+        <img src="/Assets/truck parts.jpg" class="absolute inset-0 w-full h-full object-cover">
+
+        <div class="absolute inset-0 bg-black/20"></div>
+
+        <div class="relative h-full flex items-center justify-center text-white">
+
+            <h1 class="heading text-4xl md:text-5xl font-medium">
+                Our Products
+            </h1>
+
+        </div>
+
+    </section>
+
+
+
+
+    <section class="py-10">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+
+                <!-- LEFT CONTENT -->
+                <div>
+
+                    <h2 class="text-3xl  font-semibold text-gray-900 mb-8">
+                        Truck Parts & Components
+                    </h2>
+
+                    <!-- Truck Brands -->
+                    <div class="mb-6">
+                        <h4 class="font-semibold text-gray-900 mb-1">Truck Manufacturers</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            Volvo Trucks, Mack Trucks, Freightliner Trucks, and Autocar Trucks.
+                        </p>
+                    </div>
+
+                    <!-- Engine Manufacturers -->
+                    <div class="mb-6">
+                        <h4 class="font-semibold text-gray-900 mb-1">Engine Manufacturers</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            Cummins Engines and Detroit Diesel Engines for heavy-duty commercial vehicles.
+                        </p>
+                    </div>
+
+                    <!-- Electrical & Brake Systems -->
+                    <div class="mb-6">
+                        <h4 class="font-semibold text-gray-900 mb-1">Electrical & Brake Systems</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            Components supplied by Delco Remy, Bendix, and Meritor to ensure reliable
+                            performance and safety for heavy-duty trucks and fleet vehicles.
+                        </p>
+                    </div>
+
+                    <!-- Lighting & Filtration -->
+                    <div class="mb-6">
+                        <h4 class="font-semibold text-gray-900 mb-1">Lighting & Filtration</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            Truck-Lite lighting solutions and Fleetguard filtration systems designed
+                            for durability and optimal performance in demanding environments.
+                        </p>
+                    </div>
+
+                    <!-- Aftermarket Parts -->
+                    <div>
+                        <h4 class="font-semibold text-gray-900 mb-1">Aftermarket Parts</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            We also provide high-quality aftermarket truck parts from Dorman,
+                            Pai Industries, Road Choice Truck Parts, and Match Made Truck Parts
+                            to meet various replacement and maintenance needs.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT SIDE -->
+                <div>
+
+                    <!-- Image -->
+                    <div class="fade-right mb-10">
+                        <img src="/Assets/Truck inner.jpg" class="rounded-lg shadow-lg w-full object-cover">
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t border-gray-200">
+
+        <div class="max-w-7xl mx-auto px-6 py-16">
+
+            <!-- Logo -->
+            <div class="mb-10">
+                <img src="/Assets/Logo.png" alt="APEXCO Logo" class="h-16">
+            </div>
+
+            <!-- Footer Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[2.6fr_1.4fr_1fr_1.3fr] gap-12">
+
+                <!-- ================= About ================= -->
+                <div>
+
+                    <h3 class="text-2xl text-gray-700 mb-5">
+                        About APEXCO
+                    </h3>
+
+                    <p class="text-sm leading-7 text-gray-600 mb-6">
+                        APEXCO General Supply Inc. was established in 2011 in Texas, USA.
+                        Since then, we have grown into a trusted leader in the supply of
+                        Oilfield Equipment & Spare Parts, Pipes, Valves & Fittings,
+                        Structural Steel, Marine Safety Products, Rig Electricals,
+                        Industrial Tools, PVC & CPVC products, and engineering supplies.
+                        We proudly serve the Oil & Gas, Marine, Petrochemical,
+                        Construction, and Industrial sectors with quality products,
+                        competitive pricing, and dependable service.
+                    </p>
+
+                    <div class="space-y-4 text-sm text-gray-600">
+
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-[#9F0E2D] mt-1"></i>
+                            <p>
+                                10039 Bissonnet St, Suite 312B,<br>
+                                Houston, Texas 77036, USA
+                            </p>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-[#9F0E2D] mt-1"></i>
+                            <p>
+                                6140 Hwy 6 #285,<br>
+                                Missouri City, TX 77459, USA
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Social Icons -->
+                    <!-- <div class="flex gap-4 mt-8">
+
+                            <a href="#"
+                                class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center hover:bg-[#9F0E2D] hover:text-white hover:border-[#9F0E2D] transition duration-300">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+
+                            <a href="#"
+                                class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center hover:bg-black hover:text-white transition duration-300">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+
+                            <a href="#"
+                                class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center hover:bg-blue-700 hover:text-white hover:border-blue-700 transition duration-300">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+
+                            <a href="#"
+                                class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center hover:bg-pink-600 hover:text-white hover:border-pink-600 transition duration-300">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+
+                        </div> -->
+
+                </div>
+
+                <!-- ================= Products ================= -->
+                <div>
+
+                    <h3 class="text-2xl text-gray-700 mb-5">
+                        Our Products
+                    </h3>
+
+                    <ul class="space-y-3 text-sm text-gray-600">
+
+                        <li>
+                            <a href="/products/drilling.html" class="hover:text-[#9F0E2D] transition">
+                                Drilling Equipment & Spare Parts
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="/products/pipe valve.html" class="hover:text-[#9F0E2D] transition">
+                                Pipes, Valves & Fittings
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="" class="hover:text-[#9F0E2D] transition">
+                                Studs, Bolts & Gaskets
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="/products/steel.html" class="hover:text-[#9F0E2D] transition">
+                                Steel Plate & Structural Steel
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="" class="hover:text-[#9F0E2D] transition">
+                                Rig Electricals
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="" class="hover:text-[#9F0E2D] transition">
+                                Marine Safety Products
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="" class="hover:text-[#9F0E2D] transition">
+                                Industrial Tools
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="" class="hover:text-[#9F0E2D] transition">
+                                PVC & CPVC Items
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <!-- ================= Quick Links ================= -->
+                <div>
+
+                    <h3 class="text-2xl  text-gray-700 mb-5">
+                        Quick Links
+                    </h3>
+
+                    <ul class="space-y-3 text-sm text-gray-600">
+
+                        <li><a href="index.html" class="hover:text-[#9F0E2D] transition">Home</a></li>
+
+                        <li><a href="about.html" class="hover:text-[#9F0E2D] transition">About Us</a></li>
+
+                        <li><a href="services.html" class="hover:text-[#9F0E2D] transition">Services</a></li>
+
+                        <li><a href="products.html" class="hover:text-[#9F0E2D] transition">Our Products</a></li>
+
+                        <li><a href="contact.html" class="hover:text-[#9F0E2D] transition">Contact Us</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- ================= Contact ================= -->
+                <div>
+
+                    <h3 class="text-2xl  text-gray-700 mb-5">
+                        Contact Info
+                    </h3>
+
+                    <div class="space-y-6 text-sm text-gray-600">
+
+                        <div class="flex gap-3">
+
+                            <i class="fa-solid fa-phone text-[#9F0E2D] mt-1"></i>
+
+                            <div>
+                                <p class="font-semibold text-gray-900">Phone</p>
+
+                                <a href="tel:+18325465002" class="hover:text-[#9F0E2D]">
+                                    +1 (832) 546-5002
+                                </a>
+                            </div>
+
+                        </div>
+
+                        <div class="flex gap-3">
+
+                            <i class="fa-solid fa-envelope text-[#9F0E2D] mt-1"></i>
+
+                            <div>
+                                <p class="font-semibold text-gray-900">Email</p>
+
+                                <a href="mailto:info@apexcosupplyusa.com" class="hover:text-[#9F0E2D] break-all">
+                                    info@apexcosupplyusa.com
+                                </a>
+                            </div>
+
+                        </div>
+
+                        <div class="flex gap-3">
+
+                            <i class="fa-solid fa-clock text-[#9F0E2D] mt-1"></i>
+
+                            <div>
+                                <p class="font-semibold text-gray-900">Business Hours</p>
+
+                                <p>Monday – Friday</p>
+
+                                <p>09:00 AM – 07:00 PM</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Footer -->
+        <div class="bg-[#9F0E2D]">
+
+            <div
+                class="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row justify-between items-center gap-3 text-sm text-white">
+
+                <p>
+                    © 2026 APEXCO General Supply Inc. All Rights Reserved.
+                </p>
+
+                <p>
+                    Oil & Gas • Marine • Industrial Supply Solutions
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+
+
+
+
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+
+        lucide.createIcons();
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const btn = document.getElementById("menuBtn");
+            const menu = document.getElementById("mobileMenu");
+
+            btn.addEventListener("click", function () {
+                menu.classList.toggle("hidden");
+            });
+
+        });
+
+    </script>
+
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+
+
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            lucide.createIcons();
+        });
+    </script>
+
+    <script>
+        if (window.innerWidth >= 768) {
+
+            window.addEventListener("load", function () {
+
+                const elements = document.querySelectorAll(
+                    ".fade-left, .fade-right, .fade-up, .fade-down"
+                );
+
+                const observer = new IntersectionObserver((entries, observer) => {
+
+                    entries.forEach(entry => {
+
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("show");
+                            observer.unobserve(entry.target);
+                        }
+
+                    });
+
+                }, { threshold: 0.15 });
+
+                elements.forEach(el => observer.observe(el));
+
+            });
+
+        }
+    </script>
+</body>
+
+</html>
